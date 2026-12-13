@@ -1,27 +1,29 @@
-# Привет, я Zvezdo4et
+# Hi, I'm Zvezdo4et
 
-Пишу в основном на Java: десктопные приложения, плагины для Minecraft, немного Spring. Иногда попадается C# (WPF) и что-то по мелочи в вебе. Сборка почти везде — Maven, так что если запускать из исходников, обычно достаточно `mvn package`.
+**English** | [Русский](README.ru.md)
 
-## Проекты
+I mostly write in Java: desktop apps, Minecraft plugins, a bit of Spring. Sometimes C# (WPF) and small web stuff pops up. Builds are Maven almost everywhere, so running from source usually just takes `mvn package`.
 
-### Десктоп (Java)
+## Projects
 
-- [AnyConvert](https://github.com/Zvezdo444et/AnyConvert) — конвертер файлов для Windows: картинки (40+ форматов), документы, видео и аудио.
-- [Miksher](https://github.com/Zvezdo444et/Miksher) — играет звук компьютера сразу на нескольких устройствах вывода, у каждого своя громкость (нужен VB-CABLE).
-- [StructureCopy](https://github.com/Zvezdo444et/StructureCopy) — дерево папки проекта, склейка выбранных файлов в один текст, экспорт структуры, игнор-лист.
-- [CometBrowser](https://github.com/Zvezdo444et/CometBrowser) — браузер на Swing + WebView2 с изолированными профилями.
+### Desktop (Java)
 
-### Minecraft-плагины
+- [AnyConvert](https://github.com/Zvezdo444et/AnyConvert) — a file converter for Windows: images (40+ formats), documents, video and audio.
+- [Miksher](https://github.com/Zvezdo444et/Miksher) — plays the PC sound on several output devices at once, each with its own volume (needs VB-CABLE).
+- [StructureCopy](https://github.com/Zvezdo444et/StructureCopy) — a project folder tree, concatenating selected files into one text file, structure export, ignore list.
+- [CometBrowser](https://github.com/Zvezdo444et/CometBrowser) — a browser on Swing + WebView2 with isolated profiles.
 
-- [CustomEnchantments](https://github.com/Zvezdo444et/CustomEnchantments) — 15 кастомных зачарований для Paper/Spigot 1.16.5, плюс археология.
-- [PlayerTracker](https://github.com/Zvezdo444et/PlayerTracker) — статистика и логи игроков, история инвентарей, PlaceholderAPI.
-- [RunesPlugin](https://github.com/Zvezdo444et/RunesPlugin) — руны-ядра во второй руке (Paper 1.20.1).
+### Minecraft plugins
 
-### Остальное
+- [CustomEnchantments](https://github.com/Zvezdo444et/CustomEnchantments) — 15 custom enchantments for Paper/Spigot 1.16.5, plus archeology.
+- [PlayerTracker](https://github.com/Zvezdo444et/PlayerTracker) — player statistics and logs, inventory history, PlaceholderAPI.
+- [RunesPlugin](https://github.com/Zvezdo444et/RunesPlugin) — rune cores in the off-hand (Paper 1.20.1).
 
-- [StaffManagementSystem](https://github.com/Zvezdo444et/StaffManagementSystem) — учёт сотрудников на C#/.NET 8 (WPF, MVVM) + утилита AdminTool.
-- [RESTfulHotelApi](https://github.com/Zvezdo444et/RESTfulHotelApi) — REST API отелей на Spring Boot 4 (техническое задание).
-- [ExerciseGeneratorBot](https://github.com/Zvezdo444et/ExerciseGeneratorBot) — Telegram-бот, который из пары проигранных матчей собирает случайную тренировку.
-- [KidsStoryWeb](https://github.com/Zvezdo444et/KidsStoryWeb) — статичный сайт детского центра (учебный проект).
+### Other
 
-Если что-то сломалось или хочется что-то поменять — заводите issue в нужном репозитории, разберёмся.
+- [StaffManagementSystem](https://github.com/Zvezdo444et/StaffManagementSystem) — employee records on C#/.NET 8 (WPF, MVVM) + the AdminTool utility.
+- [RESTfulHotelApi](https://github.com/Zvezdo444et/RESTfulHotelApi) — a hotel REST API on Spring Boot 4 (technical task).
+- [ExerciseGeneratorBot](https://github.com/Zvezdo444et/ExerciseGeneratorBot) — a Telegram bot that turns a couple of lost matches into a random workout.
+- [KidsStoryWeb](https://github.com/Zvezdo444et/KidsStoryWeb) — a static website for a children's center (a college project).
+
+If something is broken or you want to change something — open an issue in the right repo and we'll sort it out.
