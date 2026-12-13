@@ -1,0 +1,29 @@
+# Привет, я Zvezdo4et
+
+[English](README.md) | **Русский**
+
+Пишу в основном на Java: десктопные приложения, плагины для Minecraft, немного Spring. Иногда попадается C# (WPF) и что-то по мелочи в вебе. Сборка почти везде — Maven, так что если запускать из исходников, обычно достаточно `mvn package`.
+
+## Проекты
+
+### Десктоп (Java)
+
+- [AnyConvert](https://github.com/Zvezdo444et/AnyConvert) — конвертер файлов для Windows: картинки (40+ форматов), документы, видео и аудио.
+- [Miksher](https://github.com/Zvezdo444et/Miksher) — играет звук компьютера сразу на нескольких устройствах вывода, у каждого своя громкость (нужен VB-CABLE).
+- [StructureCopy](https://github.com/Zvezdo444et/StructureCopy) — дерево папки проекта, склейка выбранных файлов в один текст, экспорт структуры, игнор-лист.
+- [CometBrowser](https://github.com/Zvezdo444et/CometBrowser) — браузер на Swing + WebView2 с изолированными профилями.
+
+### Minecraft-плагины
+
+- [CustomEnchantments](https://github.com/Zvezdo444et/CustomEnchantments) — 15 кастомных зачарований для Paper/Spigot 1.16.5, плюс археология.
+- [PlayerTracker](https://github.com/Zvezdo444et/PlayerTracker) — статистика и логи игроков, история инвентарей, PlaceholderAPI.
+- [RunesPlugin](https://github.com/Zvezdo444et/RunesPlugin) — руны-ядра во второй руке (Paper 1.20.1).
+
+### Остальное
+
+- [StaffManagementSystem](https://github.com/Zvezdo444et/StaffManagementSystem) — учёт сотрудников на C#/.NET 8 (WPF, MVVM) + утилита AdminTool.
+- [RESTfulHotelApi](https://github.com/Zvezdo444et/RESTfulHotelApi) — REST API отелей на Spring Boot 4 (техническое задание).
+- [ExerciseGeneratorBot](https://github.com/Zvezdo444et/ExerciseGeneratorBot) — Telegram-бот, который из пары проигранных матчей собирает случайную тренировку.
+- [KidsStoryWeb](https://github.com/Zvezdo444et/KidsStoryWeb) — статичный сайт детского центра (учебный проект).
+
+Если что-то сломалось или хочется что-то поменять — заводите issue в нужном репозитории, разберёмся.
