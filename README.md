@@ -2,9 +2,8 @@
 
 **English** | [Русский](README.ru.md)
 
-I mostly write in Java: desktop apps, Minecraft plugins, a bit of Spring. Sometimes C# (WPF) and small web stuff pops up. Builds are Maven almost everywhere, so running from source usually just takes `mvn package`.
+I mostly write in Java: desktop apps, Minecraft plugins, a bit of Spring. Sometimes C# (WPF), C++ (Win32 and Arduino) and small web stuff pop up. Builds are Maven almost everywhere, so running from source usually just takes `mvn package`.
 
-I've also built a few things on Arduino boards in C++ (Arduino IDE and PlatformIO).
 
 ## Projects
 
@@ -17,7 +16,7 @@ I've also built a few things on Arduino boards in C++ (Arduino IDE and PlatformI
 
 ### Minecraft plugins
 
-- [CustomEnchantments](https://github.com/Zvezdo444et/CustomEnchantments) — 15 custom enchantments for Paper/Spigot 1.16.5, plus archeology.
+- [CustomEnchantments](https://github.com/Zvezdo444et/CustomEnchantments) — 15 custom enchantments for Paper/Spigot 1.16.5.
 - [PlayerTracker](https://github.com/Zvezdo444et/PlayerTracker) — player statistics and logs, inventory history, PlaceholderAPI.
 - [RunesPlugin](https://github.com/Zvezdo444et/RunesPlugin) — rune cores in the off-hand (Paper 1.20.1).
 
