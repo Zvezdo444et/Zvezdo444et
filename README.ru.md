@@ -4,6 +4,8 @@
 
 Пишу в основном на Java: десктопные приложения, плагины для Minecraft, немного Spring. Иногда попадается C# (WPF) и что-то по мелочи в вебе. Сборка почти везде — Maven, так что если запускать из исходников, обычно достаточно `mvn package`.
 
+Ещё есть несколько проектов на Arduino в C++ (Arduino IDE и PlatformIO).
+
 ## Проекты
 
 ### Десктоп (Java)
@@ -18,6 +20,12 @@
 - [CustomEnchantments](https://github.com/Zvezdo444et/CustomEnchantments) — 15 кастомных зачарований для Paper/Spigot 1.16.5, плюс археология.
 - [PlayerTracker](https://github.com/Zvezdo444et/PlayerTracker) — статистика и логи игроков, история инвентарей, PlaceholderAPI.
 - [RunesPlugin](https://github.com/Zvezdo444et/RunesPlugin) — руны-ядра во второй руке (Paper 1.20.1).
+
+### Arduino
+
+- [SmartHomeSenior](https://github.com/Zvezdo444et/SmartHomeSenior) — умный дом для пожилых на Arduino UNO + Nano: газ, вода, свет по движению, TFT и HC-12.
+- [FortuneOwl](https://github.com/Zvezdo444et/FortuneOwl) — сова-предсказательница на Nano: датчик расстояния, DFPlayer Mini, поворачивающаяся голова и горящие глаза.
+- [TechnoChristmasTree](https://github.com/Zvezdo444et/TechnoChristmasTree) — новогоднее шоу на трёх платах: свет, сервы и гирлянда по nRF24.
 
 ### Остальное
 
