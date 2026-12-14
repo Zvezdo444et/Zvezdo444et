@@ -2,9 +2,8 @@
 
 [English](README.md) | **Русский**
 
-Пишу в основном на Java: десктопные приложения, плагины для Minecraft, немного Spring. Иногда попадается C# (WPF) и что-то по мелочи в вебе. Сборка почти везде — Maven, так что если запускать из исходников, обычно достаточно `mvn package`.
+Пишу в основном на Java: десктопные приложения, плагины для Minecraft, немного Spring. Иногда попадается C# (WPF), C++ (Win32 и Arduino) и что-то по мелочи в вебе. Сборка почти везде — Maven, так что если запускать из исходников, обычно достаточно `mvn package`.
 
-Ещё есть несколько проектов на Arduino в C++ (Arduino IDE и PlatformIO).
 
 ## Проекты
 
@@ -17,7 +16,7 @@
 
 ### Minecraft-плагины
 
-- [CustomEnchantments](https://github.com/Zvezdo444et/CustomEnchantments) — 15 кастомных зачарований для Paper/Spigot 1.16.5, плюс археология.
+- [CustomEnchantments](https://github.com/Zvezdo444et/CustomEnchantments) — 15 кастомных зачарований для Paper/Spigot 1.16.5.
 - [PlayerTracker](https://github.com/Zvezdo444et/PlayerTracker) — статистика и логи игроков, история инвентарей, PlaceholderAPI.
 - [RunesPlugin](https://github.com/Zvezdo444et/RunesPlugin) — руны-ядра во второй руке (Paper 1.20.1).
 
