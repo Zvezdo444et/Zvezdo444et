@@ -30,6 +30,7 @@ I've also built a few things on Arduino boards in C++ (Arduino IDE and PlatformI
 ### Other
 
 - [StaffManagementSystem](https://github.com/Zvezdo444et/StaffManagementSystem) — employee records on C#/.NET 8 (WPF, MVVM) + the AdminTool utility.
+- [TrayMin](https://github.com/Zvezdo444et/TrayMin) — a small Win32 utility that hides windows in the system tray and restores them, with hotkeys and light/dark themes.
 - [RESTfulHotelApi](https://github.com/Zvezdo444et/RESTfulHotelApi) — a hotel REST API on Spring Boot 4 (technical task).
 - [ExerciseGeneratorBot](https://github.com/Zvezdo444et/ExerciseGeneratorBot) — a Telegram bot that turns a couple of lost matches into a random workout.
 - [KidsStoryWeb](https://github.com/Zvezdo444et/KidsStoryWeb) — a static website for a children's center (a college project).
