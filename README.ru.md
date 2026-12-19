@@ -30,6 +30,7 @@
 
 - [StaffManagementSystem](https://github.com/Zvezdo444et/StaffManagementSystem) — учёт сотрудников на C#/.NET 8 (WPF, MVVM) + утилита AdminTool.
 - [TrayMin](https://github.com/Zvezdo444et/TrayMin) — небольшая утилита на Win32: сворачивает окна в системный трей и возвращает их, с горячими клавишами и светлой/тёмной темами.
+- [Gromche](https://github.com/Zvezdo444et/Gromche) — расширение для Chrome с отдельной регулировкой громкости каждой вкладки от 0 до 500%.
 - [RESTfulHotelApi](https://github.com/Zvezdo444et/RESTfulHotelApi) — REST API отелей на Spring Boot 4 (техническое задание).
 - [ExerciseGeneratorBot](https://github.com/Zvezdo444et/ExerciseGeneratorBot) — Telegram-бот, который из пары проигранных матчей собирает случайную тренировку.
 - [KidsStoryWeb](https://github.com/Zvezdo444et/KidsStoryWeb) — статичный сайт детского центра (учебный проект).
